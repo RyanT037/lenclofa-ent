@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://clochlogistics.co.zw/sitemap.xml
+
+
+
+
